@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LINE Bot + Pre-Ordering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <header class="hero">
+      <nav class="nav">
+        <div class="brand">
+          <img src="assets/icon.webp" alt="LINE bot icon" />
+          <div>
+            <p class="brand-title">LINE Bot + Pre-Ordering</p>
+            <p class="brand-sub">Organized chat. Confident ordering.</p>
+          </div>
+        </div>
+        <a class="button" href="#flow">Explore Flow</a>
+      </nav>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="tag">Microeconomics Class Project</p>
+          <h1>Turn chaotic group tags into clear orders.</h1>
+          <p class="lead">
+            A LINE bot that captures every mention, routes it to the right admin, and guides
+            customers through a smooth pre-order journey with real-time updates.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#features">See Features</a>
+            <a class="ghost" href="#dashboard">Admin View</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <p class="metric">5</p>
+              <p class="metric-label">Admins rotating replies</p>
+            </div>
+            <div>
+              <p class="metric">100%</p>
+              <p class="metric-label">Tags captured</p>
+            </div>
+            <div>
+              <p class="metric">Live</p>
+              <p class="metric-label">Order status updates</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="assets/brand-image.PNG" alt="Brand hero" />
+          <div class="card-panel">
+            <p class="panel-title">Status Snapshot</p>
+            <p class="panel-text">"Your Earl Grey Pound Cake is queued. ETA 3:45 PM."</p>
+            <div class="panel-row">
+              <span class="chip">LINE Messaging</span>
+              <span class="chip">Pre-order Queue</span>
+              <span class="chip">Admin Routing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="features">
+        <div class="section-header">
+          <p class="eyebrow">What It Delivers</p>
+          <h2>Structured conversation, fast ordering, zero confusion.</h2>
+        </div>
+        <div class="feature-grid">
+          <article>
+            <h3>Tag Capture Layer</h3>
+            <p>
+              Every user mention is collected and logged so no request falls through the cracks
+              when multiple admins share a room.
+            </p>
+          </article>
+          <article>
+            <h3>Guided Pre-Order Flow</h3>
+            <p>
+              Customers move step-by-step: choose item, confirm pickup, receive order updates — all
+              without leaving LINE.
+            </p>
+          </article>
+          <article>
+            <h3>Real-Time Notifications</h3>
+            <p>
+              Automated push messages keep buyers in the loop while admins focus on fulfillment.
+            </p>
+          </article>
+          <article>
+            <h3>Admin Command Center</h3>
+            <p>
+              A lightweight dashboard monitors orders, status changes, and handoff clarity between
+              rotating responders.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split" id="flow">
+        <div>
+          <p class="eyebrow">Flow</p>
+          <h2>From tag to tray in four steps.</h2>
+          <ol class="steps">
+            <li>Customer tags the bot or sends a keyword to start.</li>
+            <li>Bot confirms the item list and collects pickup details.</li>
+            <li>Order is routed to the active admin with status tracking.</li>
+            <li>Customer receives completion and pickup readiness notices.</li>
+          </ol>
+        </div>
+        <div class="flow-card">
+          <div class="flow-row">
+            <span class="flow-label">Step 1</span>
+            <p>Detect tag, register user, open order session.</p>
+          </div>
+          <div class="flow-row">
+            <span class="flow-label">Step 2</span>
+            <p>Present menu, confirm quantity, store in queue.</p>
+          </div>
+          <div class="flow-row">
+            <span class="flow-label">Step 3</span>
+            <p>Notify admin, update dashboard status.</p>
+          </div>
+          <div class="flow-row">
+            <span class="flow-label">Step 4</span>
+            <p>Push order ready, close session.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="dashboard">
+        <div class="section-header">
+          <p class="eyebrow">Admin View</p>
+          <h2>Highlighting the menu that fuels the pre-orders.</h2>
+        </div>
+        <div class="menu-grid">
+          <figure>
+            <img src="assets/EarlGrayTeaPoundCake.jpeg" alt="Earl Grey tea pound cake" />
+            <figcaption>
+              <p>Earl Grey Pound Cake</p>
+              <span>Top seller, consistent demand</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <img src="assets/LemonPoundCake.jpg" alt="Lemon pound cake" />
+            <figcaption>
+              <p>Lemon Pound Cake</p>
+              <span>Bright citrus, quick pickup</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <img src="assets/OriginePoundCake.png" alt="Original pound cake" />
+            <figcaption>
+              <p>Original Pound Cake</p>
+              <span>Stable baseline inventory</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <img src="assets/PassionFruitPoundCake.jpg" alt="Passion fruit pound cake" />
+            <figcaption>
+              <p>Passion Fruit Pound Cake</p>
+              <span>Seasonal, high engagement</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section final">
+        <div>
+          <p class="eyebrow">Stack</p>
+          <h2>Built to ship quickly, scale cleanly.</h2>
+          <div class="stack">
+            <span>Django</span>
+            <span>LINE Messaging API</span>
+            <span>SQLite</span>
+            <span>Netlify / Render</span>
+            <span>LIFF Frontend</span>
+          </div>
+        </div>
+        <div class="cta">
+          <h3>Ready to bring order to your LINE sales?</h3>
+          <p>Adapt the flow, add more products, and keep every tag accounted for.</p>
+          <a class="button" href="#">Request a walkthrough</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>LINE Bot + Pre-ordering — Built for a faster, clearer chat-driven storefront.</p>
+    </footer>
+  </body>
+</html>
